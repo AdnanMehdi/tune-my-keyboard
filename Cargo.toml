@@ -1,0 +1,16 @@
+[package]
+name = "tunemykeyboard"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+# For capturing global keystrokes
+rdev = "0.5"
+# For low-level audio output
+cpal = "0.15"
+# For easy audio playback and mixing
+rodio = "0.17"
+# For the beautiful CLI interface
+clap = { version = "4.0", features = ["derive"] }
+# For handling Ctrl+C gracefully
+ctrlc = "3.4"
